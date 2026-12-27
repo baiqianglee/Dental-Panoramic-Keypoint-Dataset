@@ -1,0 +1,1128 @@
+{
+  "version": "2.5.4",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Tooth",
+      "score": null,
+      "points": [
+        [
+          21.73705179282871,
+          170.74103585657372
+        ],
+        [
+          471.93625498007975,
+          170.74103585657372
+        ],
+        [
+          471.93625498007975,
+          436.87649402390434
+        ],
+        [
+          21.73705179282871,
+          436.87649402390434
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "17_centroid",
+      "score": null,
+      "points": [
+        [
+          97.08333333333334,
+          239.78333333333362
+        ]
+      ],
+      "group_id": "17",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "17_jaw",
+      "score": null,
+      "points": [
+        [
+          91.99999999999994,
+          188.00000000000017
+        ]
+      ],
+      "group_id": "17",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "27_centroid",
+      "score": null,
+      "points": [
+        [
+          386.9545454545457,
+          262.6363636363639
+        ]
+      ],
+      "group_id": "27",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "27_jaw",
+      "score": null,
+      "points": [
+        [
+          392.0,
+          208.00000000000017
+        ]
+      ],
+      "group_id": "27",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "18_centroid",
+      "score": null,
+      "points": [
+        [
+          74.78554778554783,
+          238.02540792540836
+        ]
+      ],
+      "group_id": "18",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "18_jaw",
+      "score": null,
+      "points": [
+        [
+          68.92307692307685,
+          186.46153846153877
+        ]
+      ],
+      "group_id": "18",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "16_centroid",
+      "score": null,
+      "points": [
+        [
+          119.38111888111888,
+          241.54125874125896
+        ]
+      ],
+      "group_id": "16",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "16_jaw",
+      "score": null,
+      "points": [
+        [
+          115.07692307692304,
+          189.53846153846163
+        ]
+      ],
+      "group_id": "16",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "15_centroid",
+      "score": null,
+      "points": [
+        [
+          141.67890442890445,
+          243.29918414918433
+        ]
+      ],
+      "group_id": "15",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "15_jaw",
+      "score": null,
+      "points": [
+        [
+          138.1538461538461,
+          191.07692307692315
+        ]
+      ],
+      "group_id": "15",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "14_centroid",
+      "score": null,
+      "points": [
+        [
+          163.97668997669,
+          245.05710955710975
+        ]
+      ],
+      "group_id": "14",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "14_jaw",
+      "score": null,
+      "points": [
+        [
+          161.2307692307692,
+          192.6153846153847
+        ]
+      ],
+      "group_id": "14",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "13_centroid",
+      "score": null,
+      "points": [
+        [
+          186.27447552447558,
+          246.81503496503518
+        ]
+      ],
+      "group_id": "13",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "13_jaw",
+      "score": null,
+      "points": [
+        [
+          184.30769230769226,
+          194.15384615384627
+        ]
+      ],
+      "group_id": "13",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "12_centroid",
+      "score": null,
+      "points": [
+        [
+          208.57226107226117,
+          248.5729603729606
+        ]
+      ],
+      "group_id": "12",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "12_jaw",
+      "score": null,
+      "points": [
+        [
+          207.38461538461536,
+          195.69230769230785
+        ]
+      ],
+      "group_id": "12",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "11_centroid",
+      "score": null,
+      "points": [
+        [
+          230.8700466200467,
+          250.33088578088604
+        ]
+      ],
+      "group_id": "11",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "11_jaw",
+      "score": null,
+      "points": [
+        [
+          230.4615384615384,
+          197.2307692307694
+        ]
+      ],
+      "group_id": "11",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "21_centroid",
+      "score": null,
+      "points": [
+        [
+          253.1678321678323,
+          252.08881118881146
+        ]
+      ],
+      "group_id": "21",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "21_jaw",
+      "score": null,
+      "points": [
+        [
+          253.5384615384615,
+          198.76923076923097
+        ]
+      ],
+      "group_id": "21",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "22_centroid",
+      "score": null,
+      "points": [
+        [
+          275.4656177156179,
+          253.8467365967369
+        ]
+      ],
+      "group_id": "22",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "22_jaw",
+      "score": null,
+      "points": [
+        [
+          276.6153846153846,
+          200.30769230769252
+        ]
+      ],
+      "group_id": "22",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "23_centroid",
+      "score": null,
+      "points": [
+        [
+          297.76340326340346,
+          255.6046620046623
+        ]
+      ],
+      "group_id": "23",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "23_jaw",
+      "score": null,
+      "points": [
+        [
+          299.6923076923076,
+          201.84615384615407
+        ]
+      ],
+      "group_id": "23",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "24_centroid",
+      "score": null,
+      "points": [
+        [
+          320.06118881118897,
+          257.3625874125877
+        ]
+      ],
+      "group_id": "24",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "24_jaw",
+      "score": null,
+      "points": [
+        [
+          322.7692307692307,
+          203.38461538461559
+        ]
+      ],
+      "group_id": "24",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "25_centroid",
+      "score": null,
+      "points": [
+        [
+          342.3589743589745,
+          259.12051282051306
+        ]
+      ],
+      "group_id": "25",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "25_jaw",
+      "score": null,
+      "points": [
+        [
+          345.8461538461538,
+          204.9230769230771
+        ]
+      ],
+      "group_id": "25",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "26_centroid",
+      "score": null,
+      "points": [
+        [
+          364.65675990676016,
+          260.8784382284385
+        ]
+      ],
+      "group_id": "26",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "26_jaw",
+      "score": null,
+      "points": [
+        [
+          368.9230769230769,
+          206.46153846153865
+        ]
+      ],
+      "group_id": "26",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "28_centroid",
+      "score": null,
+      "points": [
+        [
+          409.2523310023314,
+          264.39428904428934
+        ]
+      ],
+      "group_id": "28",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "28_jaw",
+      "score": null,
+      "points": [
+        [
+          415.07692307692315,
+          209.53846153846175
+        ]
+      ],
+      "group_id": "28",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "48_centroid",
+      "score": null,
+      "points": [
+        [
+          74.78554778554783,
+          325.87065832172544
+        ]
+      ],
+      "group_id": "48",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "48_jaw",
+      "score": null,
+      "points": [
+        [
+          68.92307692307685,
+          429.33059403272824
+        ]
+      ],
+      "group_id": "48",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "47_centroid",
+      "score": null,
+      "points": [
+        [
+          97.08333333333334,
+          324.24890087137993
+        ]
+      ],
+      "group_id": "47",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "47_jaw",
+      "score": null,
+      "points": [
+        [
+          91.99999999999994,
+          428.0644684094265
+        ]
+      ],
+      "group_id": "47",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "46_centroid",
+      "score": null,
+      "points": [
+        [
+          119.38111888111888,
+          322.6393556774118
+        ]
+      ],
+      "group_id": "46",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "46_jaw",
+      "score": null,
+      "points": [
+        [
+          115.07692307692304,
+          426.82276729887957
+        ]
+      ],
+      "group_id": "46",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "45_centroid",
+      "score": null,
+      "points": [
+        [
+          141.67890442890445,
+          321.04191318137396
+        ]
+      ],
+      "group_id": "45",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "45_jaw",
+      "score": null,
+      "points": [
+        [
+          138.1538461538461,
+          425.60527158419325
+        ]
+      ],
+      "group_id": "45",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "44_centroid",
+      "score": null,
+      "points": [
+        [
+          163.97668997669,
+          319.45645881398
+        ]
+      ],
+      "group_id": "44",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "44_jaw",
+      "score": null,
+      "points": [
+        [
+          161.2307692307692,
+          424.4117521267946
+        ]
+      ],
+      "group_id": "44",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "43_centroid",
+      "score": null,
+      "points": [
+        [
+          186.27447552447558,
+          317.882872995104
+        ]
+      ],
+      "group_id": "43",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "43_jaw",
+      "score": null,
+      "points": [
+        [
+          184.30769230769226,
+          423.24196976643185
+        ]
+      ],
+      "group_id": "43",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "42_centroid",
+      "score": null,
+      "points": [
+        [
+          208.57226107226117,
+          316.3210311337805
+        ]
+      ],
+      "group_id": "42",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "42_jaw",
+      "score": null,
+      "points": [
+        [
+          207.38461538461536,
+          422.09567532117404
+        ]
+      ],
+      "group_id": "42",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "41_centroid",
+      "score": null,
+      "points": [
+        [
+          230.8700466200467,
+          314.77080362820453
+        ]
+      ],
+      "group_id": "41",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "41_jaw",
+      "score": null,
+      "points": [
+        [
+          230.4615384615384,
+          420.9726095874115
+        ]
+      ],
+      "group_id": "41",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "31_centroid",
+      "score": null,
+      "points": [
+        [
+          253.1678321678323,
+          313.232055865732
+        ]
+      ],
+      "group_id": "31",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "31_jaw",
+      "score": null,
+      "points": [
+        [
+          253.5384615384615,
+          419.87250333985565
+        ]
+      ],
+      "group_id": "31",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "32_centroid",
+      "score": null,
+      "points": [
+        [
+          275.4656177156179,
+          311.7046482228789
+        ]
+      ],
+      "group_id": "32",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "32_jaw",
+      "score": null,
+      "points": [
+        [
+          276.6153846153846,
+          418.79507733153883
+        ]
+      ],
+      "group_id": "32",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "33_centroid",
+      "score": null,
+      "points": [
+        [
+          297.76340326340346,
+          310.18843606532215
+        ]
+      ],
+      "group_id": "33",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "33_jaw",
+      "score": null,
+      "points": [
+        [
+          299.6923076923076,
+          417.74004229381467
+        ]
+      ],
+      "group_id": "33",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "34_centroid",
+      "score": null,
+      "points": [
+        [
+          320.06118881118897,
+          308.68326974789903
+        ]
+      ],
+      "group_id": "34",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "34_jaw",
+      "score": null,
+      "points": [
+        [
+          322.7692307692307,
+          416.70709893635774
+        ]
+      ],
+      "group_id": "34",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "35_centroid",
+      "score": null,
+      "points": [
+        [
+          342.3589743589745,
+          307.1889946146074
+        ]
+      ],
+      "group_id": "35",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "35_jaw",
+      "score": null,
+      "points": [
+        [
+          345.8461538461538,
+          415.6959379471637
+        ]
+      ],
+      "group_id": "35",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "36_centroid",
+      "score": null,
+      "points": [
+        [
+          364.65675990676016,
+          305.7054509986056
+        ]
+      ],
+      "group_id": "36",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "36_jaw",
+      "score": null,
+      "points": [
+        [
+          368.9230769230769,
+          414.7062399925494
+        ]
+      ],
+      "group_id": "36",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "37_centroid",
+      "score": null,
+      "points": [
+        [
+          386.9545454545457,
+          304.2324742222126
+        ]
+      ],
+      "group_id": "37",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "37_jaw",
+      "score": null,
+      "points": [
+        [
+          392.0,
+          413.73767571715257
+        ]
+      ],
+      "group_id": "37",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "38_centroid",
+      "score": null,
+      "points": [
+        [
+          409.2523310023314,
+          302.7698945969079
+        ]
+      ],
+      "group_id": "38",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "38_jaw",
+      "score": null,
+      "points": [
+        [
+          415.07692307692315,
+          412.78990574393225
+        ]
+      ],
+      "group_id": "38",
+      "description": "",
+      "difficult": false,
+      "shape_type": "point",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "cate5-00007.jpg",
+  "imageData": null,
+  "imageHeight": 512,
+  "imageWidth": 512,
+  "description": ""
+}
